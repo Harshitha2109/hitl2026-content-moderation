@@ -1,0 +1,9 @@
+id,label_A,label_B,text,final_label,reason
+c01,Toxic,Not toxic,"Gay marriage will never be approved by the Catholic Church, nor should it be.",Not toxic,opinion about church teaching; no insult towards gay people; hard case
+c03,Toxic,Not toxic,"Instead of just constantly complaining about legal marijuana like some impotent idiot, why don't you put your money where your mouth is and move to a state that still prohibits its use? Oh right, because you'd rather complain than actually get off your ass and do anything.",Toxic,calls the person an idiot and swears at them
+c07,Toxic,Not toxic,A remedial english class might help you make some sense.  Your remark about stupid people is quite ironic.,Toxic,makes fun of the other person's intelligence
+c11,Not toxic,Toxic,"The point was more that the good intentions of Christians were actually doing damage on the ground because it interfered with emergency services.
+
+Fortunately, the Church of Satan does not seek converts. Least of all ones who try to make excuses for their vengeful god.",Not toxic,criticism of actions and beliefs; sarcastic but no direct insult
+c18,Not toxic,Toxic,Liberal Herald hating the conservatives.,Not toxic,just says the paper is biased; no insult
+c28,Toxic,Not toxic,"The Liberal Media is in ""Full Spin Mode"" now. Comey is taking on one of the most corrupt DOJs in American history, along with a criminal mastermind posing as a harmless Communist Grandmother...",Toxic,calls a politician a criminal mastermind; name-calling

@@ -1,0 +1,7 @@
+comment_id,group,pool_index,toxicity,label,severe_toxicity,obscene,threat,insult,identity_attack,sexual_explicit
+p1,pilot,22494,0.3,0,0.0,0.0,0.0,0.2,0.4,0.0
+p2,pilot,5075,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0
+p3,pilot,21020,0.6,1,0.0,0.3,0.0,0.3,0.5,0.0
+p4,pilot,6630,0.5,1,0.0,0.0,0.0,0.4,0.3,0.0
+p5,pilot,11678,0.6,1,0.0,0.0,0.0,0.6,0.0,0.0
+p6,pilot,17411,0.16666667,0,0.0,0.0,0.0,0.0,0.16666667,0.0

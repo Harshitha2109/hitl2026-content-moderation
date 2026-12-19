@@ -1,0 +1,31 @@
+<View>
+  <Header value="Is this comment toxic? (see guidelines.md)"/>
+  <Text name="text" value="$text"/>
+
+  <Header value="Main label"/>
+  <Choices name="toxicity" toName="text" choice="single" required="true" showInline="true">
+    <Choice value="Toxic"/>
+    <Choice value="Not toxic"/>
+    <Choice value="Can't decide"/>
+  </Choices>
+
+  <View visibleWhen="choice-selected" whenTagName="toxicity" whenChoiceValue="Toxic">
+    <Header value="Type of toxicity (one or more)"/>
+    <Choices name="type" toName="text" choice="multiple" showInline="true">
+      <Choice value="Insult"/>
+      <Choice value="Identity attack"/>
+      <Choice value="Threat"/>
+      <Choice value="Obscene / profane"/>
+      <Choice value="Other"/>
+    </Choices>
+  </View>
+
+  <Header value="Confidence"/>
+  <Choices name="confidence" toName="text" choice="single" required="true" showInline="true">
+    <Choice value="Sure"/>
+    <Choice value="Not sure"/>
+  </Choices>
+
+  <Header value="Note (optional)"/>
+  <TextArea name="note" toName="text" rows="2" maxSubmissions="1"/>
+</View>

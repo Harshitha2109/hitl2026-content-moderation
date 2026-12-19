@@ -1,0 +1,47 @@
+id,group,toxicity,label,label_A,label_B,text,final_label,reason,source,soft_toxic
+c01,gold_toxic,1.0,1,Toxic,Not toxic,"Gay marriage will never be approved by the Catholic Church, nor should it be.",Not toxic,opinion about church teaching; no insult towards gay people; hard case,adjudication,0.5
+c02,borderline,0.5945946,1,Not toxic,Not toxic,Funny.most fascists and Nazis are the rioting tolerant left.  Plenty videos on YouTube to prove my point.  Yelling..screeming.  throwing rocks..bottles...it's pathetic really...,Not toxic,,agreement,0.0
+c03,gold_toxic,0.82857144,1,Toxic,Not toxic,"Instead of just constantly complaining about legal marijuana like some impotent idiot, why don't you put your money where your mouth is and move to a state that still prohibits its use? Oh right, because you'd rather complain than actually get off your ass and do anything.",Toxic,calls the person an idiot and swears at them,adjudication,0.5
+c04,gold_clean,0.0,0,Not toxic,Not toxic,Well argued point. Can't argue that logic.,Not toxic,,agreement,0.0
+c05,borderline,0.4,0,Not toxic,Not toxic,Killing a porcupine seems so pointless!,Not toxic,,agreement,0.0
+c06,gold_clean,0.0,0,Not toxic,Not toxic,"Hmm . . . I hear hospital nursery nurses only drop one in 100,000 babies.  I guess that's acceptable, hunh?",Not toxic,,agreement,0.0
+c07,borderline,0.6111111,1,Toxic,Not toxic,A remedial english class might help you make some sense.  Your remark about stupid people is quite ironic.,Toxic,makes fun of the other person's intelligence,adjudication,0.5
+c08,random,0.3,0,Not toxic,Not toxic,"I will not sleep tonight thinking of those poor men who were exsanguinated  to death, with their blood sold to the Viet Cong.
+
+How perverse and barbaric.",Not toxic,,agreement,0.0
+c09,random,0.0,0,Not toxic,Not toxic,He will be released after 25 years at the end of his sentence. And then deported. Not on parole.,Not toxic,,agreement,0.0
+c10,random,0.0,0,Not toxic,Not toxic,Great country deserves better,Not toxic,,agreement,0.0
+c11,borderline,0.6,1,Not toxic,Toxic,"The point was more that the good intentions of Christians were actually doing damage on the ground because it interfered with emergency services.
+
+Fortunately, the Church of Satan does not seek converts. Least of all ones who try to make excuses for their vengeful god.",Not toxic,criticism of actions and beliefs; sarcastic but no direct insult,adjudication,0.5
+c12,borderline,0.5,1,Not toxic,Not toxic,C'mon. I'm going to be 70 soon. Gimme gun carry permit for a pistol. Gonna need a .375 magnum S&W revolver to kill this make. You cops are never anywhere to be found when victims need you.,Not toxic,,agreement,0.0
+c13,borderline,0.4,0,Not toxic,Not toxic,"yup...always the good old days. Put the kid in the corner, riducle them.  The good old days.",Not toxic,,agreement,0.0
+c14,gold_toxic,0.8333333,1,Toxic,Toxic,Gosh...with that much history why would you get yourself pregnant by that animal for the 2nd time?,Toxic,,agreement,1.0
+c15,random,0.0,0,Not toxic,Not toxic,Curious...I know over 20 folks growing huge amounts of weed. They're paying taxes and carrying their weight. No one is arresting them.,Not toxic,,agreement,0.0
+c16,gold_clean,0.0,0,Not toxic,Not toxic,I promise I'll pull out...,Not toxic,,agreement,0.0
+c17,random,0.0,0,Not toxic,Not toxic,The only concern I have is for my wasted tax dollars.,Not toxic,,agreement,0.0
+c18,random,0.4,0,Not toxic,Toxic,Liberal Herald hating the conservatives.,Not toxic,just says the paper is biased; no insult,adjudication,0.5
+c19,borderline,0.4,0,Toxic,Toxic,"I'm with you, John
+
+And yes, Steve King is a virulent racist and another eugenicist like Trump is.
+
+And they both represent the ethos of the current Republican Party perfectly.
+
+The Republican Congress is rife with racists.",Toxic,,agreement,1.0
+c20,random,0.0,0,Not toxic,Not toxic,"Well guess what. I'm not Catholic. But you are playing the bias card very strongly, assuming religion exists to control people. 
+There is no ""fail"" at religion. It is not a pass / fail test. 
+Your definition is only yours. It works for you. It is not the truth for most people.",Not toxic,,agreement,0.0
+c21,gold_clean,0.0,0,Not toxic,Not toxic,"No they didn't.  They left because of competitive forces, some legal (trade) and some not (dumping by other countries).",Not toxic,,agreement,0.0
+c22,borderline,0.5,1,Not toxic,Not toxic,I have a right to free speech whether you like it or not.  I find your comments and positions indicated by button clicks to be hateful and arrogant.  Probably just like you perceive mine.  Tell me that you can conceive of the possibility that you are not absolutely correct.,Not toxic,,agreement,0.0
+c23,gold_clean,0.0,0,Not toxic,Not toxic,"I'll vouch for cannabis helping me get off a benzo, which some consider even harder to get off than Heroin.",Not toxic,,agreement,0.0
+c24,random,0.0,0,Not toxic,Not toxic,As opposed to rightist rhetoric ? Beer and bunting ? Country clubbing and social sports ?,Not toxic,,agreement,0.0
+c25,borderline,0.5,1,Not toxic,Not toxic,"Oh, I know, he's gonna tweet them to death!",Not toxic,,agreement,0.0
+c26,gold_toxic,0.85,1,Toxic,Toxic,"I'll try to post this again. Star-Advertiser IS MONITORING and DELETING our post. Thanks SA for steering​ the conversation.   
+Black Lives Matter Protesters Chant 'Pigs In A Blanket, Fry 'Em Like Bacon!' KILL THE COPS!
+Are you OK with this?",Toxic,,agreement,1.0
+c27,random,0.0,0,Not toxic,Not toxic,What court are you expecting tRump to take an oath?  LOL,Not toxic,,agreement,0.0
+c28,random,0.5,1,Toxic,Not toxic,"The Liberal Media is in ""Full Spin Mode"" now. Comey is taking on one of the most corrupt DOJs in American history, along with a criminal mastermind posing as a harmless Communist Grandmother...",Toxic,calls a politician a criminal mastermind; name-calling,adjudication,0.5
+c29,gold_toxic,0.8333333,1,Toxic,Toxic,"Canadians have elected a fool to lead the country, hopefully they will come to their senses before the next election.",Toxic,,agreement,1.0
+c30,borderline,0.4,0,Not toxic,Not toxic,"Dear Canadian cheese producers, I have ONE message to you: learn to compete without protection, you are an embarrassing (and gouging) us.
+
+Dear Canadian Gov, I have ONE message to you: centrally planned economies failed, are you not able to learn? I am sure in Cuba, Venezuela cheese is also centrally planned.",Not toxic,,agreement,0.0
